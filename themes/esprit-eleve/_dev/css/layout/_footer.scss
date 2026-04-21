@@ -1,0 +1,190 @@
+.footer-newsletter {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: $footer-before-bg-color;
+
+    @include media-breakpoint-down(sm) {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .block_newsletter {
+        align-items: center;
+
+        .h1 {
+            @include media-breakpoint-up(xl) {
+                white-space: nowrap;
+            }
+        }
+
+        &-right {
+            display: flex;
+
+            @include media-breakpoint-down(md) {
+                margin-top: $spacer-2;
+            }
+
+            @include media-breakpoint-down(sm) {
+                margin-top: 20px;
+            }
+
+            form {
+                padding-left: 50px;
+                margin-bottom: 0;
+
+                @include media-breakpoint-down(lg) {
+                    padding-left: 0;
+                }
+            }
+
+            &-form-content {
+                display: flex;
+                justify-content: flex-end;
+                align-items: center;
+
+                @include media-breakpoint-down(sm) {
+                    flex-wrap: wrap;
+                }
+
+                .form-group-type-email {
+                    width: 100%;
+                    margin-bottom: 0;
+                }
+
+                .btn {
+                    min-width: max-content;
+                    margin-left: 20px;
+
+                    @include media-breakpoint-down(sm) {
+                        width: 100%;
+                        margin-top: 10px;
+                        margin-left: 0;
+                    }
+                }
+            }
+
+            &-form-messages {
+                *:first-child {
+                    margin-top: $spacer;
+                }
+
+                .form-group {
+                    margin-bottom: 0;
+                }
+            }
+        }
+
+        &_alert {
+            padding: 0;
+            margin-bottom: 10px;
+            background-color: transparent;
+            border: 0;
+            text-align: left;
+
+            &.alert-success {
+                color: $c_txt;
+            }
+        }
+    }
+}
+
+.footer-before {
+    margin-top: 100px;
+
+    @include media-breakpoint-down(md) {
+        margin-top: 80px;
+    }
+}
+
+.footer-middle {
+    position: relative;
+    padding: 50px 0 100px;
+    background-color: $footer-middle-bg-color;
+
+    @include media-breakpoint-down(md) {
+        padding: 50px 0;
+    }
+
+    @include media-breakpoint-down(sm) {
+        padding: 40px 0 50px;
+    }
+
+    &-content {
+        justify-content: space-between;
+
+        > div + div {
+            @include media-breakpoint-down(md) {
+                margin-top: 20px;
+            }
+        }
+    }
+
+    &-contact {
+        .logo {
+            margin-bottom: $spacer-2;
+
+            @include media-breakpoint-down(sm) {
+                margin-bottom: 20px;
+            }
+        }
+    }
+
+    &-collapse {
+        position: relative;
+        margin-bottom: 0 !important;
+
+        &::after {
+            position: absolute;
+            top: 0;
+            right: 30px;
+            font-family: icons;
+            content: $icon-chevron-up;
+            transition: all .3s ease-out;
+        }
+
+        &.collapsed {
+            &::after {
+                content: $icon-chevron-down;
+            }
+        }
+    }
+
+    .footer-list {
+        margin-bottom: 0;
+
+        @include media-breakpoint-up(md) {
+            margin-top: $spacer;
+        }
+
+        li {
+            margin-top: 10px;
+        }
+    }
+}
+
+.footer-after {
+    position: relative;
+    padding-bottom: 20px;
+    background-color: $footer-after-bg-color;
+
+    @include media-breakpoint-down(md) {
+        padding-bottom: $spacer-2;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &-copyright {
+        margin-bottom: 0;
+
+        @include media-breakpoint-down(sm) {
+            padding-top: 50px;
+            margin-bottom: $spacer;
+            border-top: 1px solid $border-color;
+        }
+    }
+}

@@ -1,0 +1,81 @@
+.contact-rich {
+    @include media-breakpoint-down(lg) {
+        margin-bottom: $spacer-2;
+    }
+
+    @include media-breakpoint-down(sm) {
+        margin-bottom: $spacer;
+    }
+
+    .h2 {
+        margin-bottom: 50px;
+
+        @include media-breakpoint-down(sm) {
+            margin-bottom: $spacer-2;
+        }
+    }
+
+    &-item {
+        display: flex;
+        align-items: flex-start;
+
+        @include media-breakpoint-down(md) {
+            margin-bottom: $spacer-2;
+        }
+
+        + .contact-rich-item {
+            margin-top: 40px;
+
+            @include media-breakpoint-down(md) {
+                margin-top: 0;
+            }
+        }
+
+        i {
+            display: flex;
+            align-items: center;
+            height: 40px;
+            margin-right: 25px;
+            font-size: 40px;
+        }
+
+        p {
+            margin-bottom: 0;
+        }
+
+        a {
+            border-bottom: 1px solid;
+        }
+    }
+}
+
+.contact-form {
+    &-card {
+        padding: 40px 50px;
+        margin-bottom: 50px;
+
+        @include media-breakpoint-down(sm) {
+            padding: $spacer-2;
+            margin-bottom: $spacer-2;
+        }
+
+        h1 {
+            margin-bottom: $spacer-2;
+        }
+    }
+
+    .form-footer {
+        margin-top: 50px;
+        text-align: right;
+
+        @include media-breakpoint-down(sm) {
+            margin-top: $spacer-2;
+        }
+
+        .btn {
+            @include media-breakpoint-down(sm) {
+                width: 100%;
+            }
+        }
+    }
+}

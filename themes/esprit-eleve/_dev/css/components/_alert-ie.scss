@@ -1,0 +1,53 @@
+// Alert IE
+#alert-ie {
+    position: relative;
+    z-index: 9999;
+    padding: 30px;
+    background-color: $alert-ie-bg-color;
+    text-align: center;
+
+    p {
+        margin-bottom: 0;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 23px;
+        color: $alert-ie-text-color;
+    }
+
+    .browser {
+        display: inline-block;
+        padding-top: 45px;
+        background-position: top center;
+        background-repeat: no-repeat;
+        background-size: 30px;
+        font-size: 20px;
+        line-height: 20px;
+        color: $alert-ie-text-color;
+        vertical-align: middle;
+
+        + .browser {
+            margin-left: 20px;
+        }
+
+        &.browser-chrome {
+            background-image: url('../backgrounds/chrome.svg');
+        }
+
+        &.browser-firefox {
+            background-image: url('../backgrounds/firefox.svg');
+        }
+
+        &.browser-edge {
+            background-image: url('../backgrounds/edge.svg');
+        }
+
+        span {
+            display: block;
+        }
+    }
+
+    .btn {
+        background-color: $alert-ie-btn-bg-color;
+        color: $alert-ie-btn-text-color;
+    }
+}

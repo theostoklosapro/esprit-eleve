@@ -1,0 +1,62 @@
+.order-confirmation {
+    &-top {
+        text-align: center;
+
+        #order-details {
+            margin-top: $spacer-2;
+        }
+    }
+
+    &-table {
+        .table-resp {
+            @include media-breakpoint-down(sm) {
+                margin-bottom: $spacer-2;
+            }
+        }
+    }
+
+    &-registration-form {
+        margin-top: 40px;
+
+        @include media-breakpoint-down(sm) {
+            margin-top: $spacer-2;
+        }
+
+        .form-fields {
+            display: flex;
+            flex-wrap: wrap;
+            margin-right: -$spacer;
+            margin-left: -$spacer;
+        }
+
+        .form-group {
+            padding: 0 $spacer;
+        }
+
+        .form-group-type {
+            &-text,
+            &-password,
+            &-email {
+                flex: 0 0 50%;
+                max-width: 50%;
+
+                @include media-breakpoint-down (md) {
+                    flex: 0 0 100%;
+                    max-width: 100%;
+                    margin-left: 0;
+                }
+            }
+
+            &-radio-buttons,
+            &-checkbox {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+        }
+
+        .form-footer {
+            margin-top: 50px;
+            text-align: center;
+        }
+    }
+}

@@ -1,0 +1,25 @@
+.pagination {
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+
+    &-item {
+        margin-right: 10px;
+
+        &:last-child {
+            margin-right: 0;
+        }
+
+        &.active {
+            font-weight: 700;
+        }
+
+        &-prev {
+            margin-right: $spacer-2;
+        }
+
+        &-next {
+            margin-left: 20px;
+        }
+    }
+}

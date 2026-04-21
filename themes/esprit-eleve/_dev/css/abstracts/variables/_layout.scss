@@ -1,0 +1,57 @@
+//option
+// $enable-fluid-layout:            false;
+
+// Spacing
+$spacer: 16px;
+$spacer-0_5: $spacer * .5;
+$spacer-1_5: $spacer * 1.5;
+$spacer-2: $spacer * 2;
+$spacer-3: $spacer * 3;
+
+// Box shadows
+$box-shadow:                  2px 2px 8px 0 rgba($black, .2);
+
+// Border radius
+$border-radius: 5px;
+
+/*
+ *  Bootstrap override
+*/
+
+// Container
+$grid-breakpoints: (
+    xs: 0,
+    sm: 576px,
+    md: 768px,
+    lg: 992px,
+    xl: 1200px,
+    xxl: 1680px
+);
+
+$container-max-widths: (
+    sm: 100%,
+    md: 100%,
+    lg: 100%,
+    xl: 100%,
+    xxl: 1680px
+);
+
+$container-space: 64px;
+$container-space-mobile: 20px;
+
+// Gutters
+$grid-gutter-width: 30px !default;
+$grid-gutter-mobile-width: 20px;
+
+// Options
+$enable-rounded:            false;
+$enable-shadows:            true;
+
+// Links
+$link-hover-decoration:     none;
+
+// Input border color
+$input-focus-border-color: $primary;
+
+// Header mobile height
+$header-mobile-height: 112px;

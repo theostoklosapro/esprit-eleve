@@ -1,0 +1,124 @@
+.no-border {
+    border: none;
+}
+
+.link-unstyle {
+    color: inherit;
+}
+
+.link-border {
+    border-bottom: 1px solid;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.no-scroll {
+    overflow: hidden;
+    -ms-overflow-style: none;
+}
+
+.opacity-05 {
+    opacity: .5;
+}
+
+.opacity-07 {
+    opacity: .7;
+}
+
+.opacity-08 {
+    opacity: .8;
+}
+
+.fw-500 {
+    font-weight: 500;
+}
+
+.fw-600 {
+    font-weight: 600;
+}
+
+.fw-700 {
+    font-weight: 700;
+}
+
+.font-title {
+    font-family: $font-title;
+}
+
+// Colors
+
+// Generate color classes
+$colors: (
+    primary: ($primary),
+    secondary: ($secondary),
+    gray-100: ($gray-100),
+    gray-200: ($gray-200),
+    gray-300: ($gray-300),
+    gray-400: ($gray-400),
+    success: ($success),
+    warning: ($warning),
+    danger: ($danger),
+);
+
+@each $color in $colors {
+    $classe:  nth($color, 1);
+
+    .c-#{$classe} {
+        color: nth($color, 2);
+    }
+}
+
+$bg-colors: (
+    'primary': ($primary),
+    'secondary': ($secondary),
+    'secondary-light': ($secondary-light),
+    'secondary-dark': ($secondary-dark),
+    'tertiary': ($tertiary),
+    'gray-100': ($gray-100),
+    'gray-200': ($gray-200),
+    'gray-300': ($gray-300),
+    'gray-400': ($gray-400),
+    'c-txt': ($c_txt),
+    'black': ($black),
+    'success': ($success),
+    'warning': ($warning),
+    'danger': ($danger),
+);
+
+@each $bg-color in $bg-colors {
+    $classe: nth($bg-color, 1);
+
+    .bg-#{$classe} {
+        background-color: nth($bg-color, 2);
+    }
+}
+
+$border-colors: (
+    'success': ($success),
+    'danger': ($danger)
+);
+
+@each $border-color in $border-colors {
+    $classe: nth($border-color, 1);
+
+    .border-#{$classe} {
+        border-color: nth($border-color, 2) !important;
+    }
+}
+
+// Generate svg color classes
+$svg-colors: (
+    primary: ($primary),
+    secondary: ($secondary)
+);
+
+@each $color in $svg-colors {
+    $classe:  nth($color, 1);
+    $svg_color: nth($color, 2);
+
+    .svg-c-#{$classe} {
+        @include svg-color($svg_color);
+    }
+}

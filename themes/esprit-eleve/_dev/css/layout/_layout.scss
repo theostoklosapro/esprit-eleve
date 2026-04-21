@@ -1,0 +1,71 @@
+.container {
+    padding-right: $container-space;
+    padding-left: $container-space;
+
+    @include media-breakpoint-down(sm) {
+        padding-right: $container-space-mobile;
+        padding-left: $container-space-mobile;
+    }
+}
+
+// Update grid gutter
+.row {
+    margin-right: calc($grid-gutter-width / -2);
+    margin-left: calc($grid-gutter-width / -2);
+
+    @include media-breakpoint-down(sm) {
+        margin-right: calc($grid-gutter-mobile-width / -2);
+        margin-left: calc($grid-gutter-mobile-width / -2);
+    }
+}
+
+.row > .col,
+.row > [class*='col-'] {
+    padding-right: calc($grid-gutter-width / 2);
+    padding-left: calc($grid-gutter-width / 2);
+
+    @include media-breakpoint-down(sm) {
+        padding-right: calc($grid-gutter-mobile-width / 2);
+        padding-left: calc($grid-gutter-mobile-width / 2);
+    }
+}
+
+body {
+    background-color: $body-bg-color;
+    font-size: $fs_normal;
+    line-height: $normal-line-height;
+
+    // &.menu-open {
+    //     overflow: hidden;
+    // }
+
+    &.menu-open {
+        overflow: hidden;
+
+        &::before {
+            width: 100vw;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 3;
+            background-color: rgba($black, .5);
+            content: '';
+        }
+    }
+
+    &.body-backdrop {
+        overflow: hidden;
+
+        &::before {
+            width: 100vw;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 3;
+            background-color: rgba($black, .5);
+            content: '';
+        }
+    }
+}

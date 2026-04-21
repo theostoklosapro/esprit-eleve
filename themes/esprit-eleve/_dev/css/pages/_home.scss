@@ -1,0 +1,4 @@
+//home content spacing
+.page-home > *:not(:last-child) {
+    margin-bottom: $spacer-3;
+}

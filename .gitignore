@@ -1,0 +1,9 @@
+# Tout ignorer par défaut
+/*
+/.*
+
+# Sauf la racine contrôlée ci-dessous
+!/.gitignore
+!/themes
+/themes/*
+!/themes/esprit-eleve

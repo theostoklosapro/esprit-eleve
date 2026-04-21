@@ -1,0 +1,137 @@
+// Colors
+$white:             #ffffff;
+$black:             #000000;
+$primary:           #124734;
+$primary-dark:      #0e3728;
+$secondary:         #e7e1cc;
+$secondary-light:   #f2f0e3;
+$secondary-dark:    #dfd9c4;
+$tertiary:          #b7c2be;
+$gray-100:          #d9d9d9;
+$gray-200:          #a6b0b9;
+$gray-300:          #d3dae0;
+$gray-400:          #e1e1e1;
+$gray-500:          #1c1c1c;
+$success:           #13955e;
+$warning:           #fbaa30;
+$danger:            #ed4b46;
+
+$white-05:            rgba(#ffffff, .5);
+$primary-05:          rgba($primary, .5);
+$primary-075:         rgba($primary, .75);
+$bg-dark:             $gray-100;
+$c_txt:               $primary;
+$body-bg-color:       $secondary-light;
+$border-color:        rgba($primary, .25);
+$separator-color:     rgba($primary, .25);
+$border-selected-color: $secondary;
+
+// Card
+$card-bg-color:             $secondary;
+$card-address-bg-color:     $white-05;
+$card-header-border-color: $gray-200;
+
+// Header
+$header-top-bg-color: $secondary;
+$header-nav-bg-color: $secondary-light;
+$menu-icon-color: $primary;
+$header-link-resp-color: $secondary-light;
+$top-menu-resp-bg-color: $secondary-light;
+$sub-menu-bg-color: $secondary;
+$menu-btn-resp-text-color: $primary;
+
+// Footer
+$footer-before-bg-color:    $secondary-dark;
+$footer-middle-bg-color: $secondary;
+$footer-after-bg-color: $secondary;
+
+// Modal
+$modal-header-bg-color: $primary;
+$modal-header-text-color: $secondary-light;
+$modal-content-bg-color: $secondary-light;
+$modal-wishlist-list-bg-color: $secondary;
+
+// Facet
+$facet-modal-bg-color: $body-bg-color;
+$facet-mobile-card-bg-color: $secondary;
+$range-bg-color: $secondary-light;
+$range-bg-color-active: $primary;
+$range-select-bg-color: $primary;
+
+// Form
+$radio-border-color: $primary;
+$radio-bg-color: $primary;
+$dropdown-menu-bg-color: $white-05;
+$dropdown-menu-link-bg-color: $white;
+$dropdown-menu-link-hover-bg-color: $gray-400;
+
+// Search
+$search-result-hover-bg: $gray-400;
+
+// Category
+$category-header-text-color: $secondary-light;
+$category-header-gradient: linear-gradient(90deg, $gray-500 0%, rgba($primary, 0) 100%);
+$category-header-noimage-gradient : linear-gradient(90deg, $gray-500 0%, rgba($primary, 1) 100%);
+
+// Product
+$highlighted-bg-color: $secondary-dark;
+$quickview-hover-bg-color: $primary-dark;
+$color-attribute-border-color: $gray-200;
+$color-attribute-selected-border-color: $black;
+$product-image-bg-color: $gray-400;
+$product-zoom-hover-bg-color: $primary-075;
+
+// Cart
+$product-line-bg-color: $gray-400;
+$voucher-input-border-color: $primary;
+$order-conf-total-bg-color: $gray-300;
+
+// Checkout
+$checkout-option-bg-color: $white-05;
+$checkout-option-selected-broder-color: $secondary;
+$checkout-option-name-text-color: $black;
+$checkout-option-extra-bg-color: $secondary-dark;
+
+// Splide
+$splide-active-border-color: $primary;
+
+// Slider home PS
+$slider-ps-nav-bg-color: $primary;
+$slider-ps-nav-hover-bg-color: $primary-dark;
+
+// Alert
+$alert-success-bg-color: $primary;
+$alert-success-text-color: $secondary-light;
+
+// Reassurance
+$reassurance-bg-color: $primary;
+$reassurance-text-color: $secondary-light;
+
+// Table
+$table-bg-color: $secondary;
+$table-border-color: $secondary;
+$table-resp-bg-color: $secondary;
+
+// Link
+$link-hover-color: $primary-dark;
+
+// Discount
+$discount-bg-color: $secondary;
+
+// Pack
+$pack-miniature-bg-color: $secondary;
+
+// Flag
+$flag-bg-color: $primary;
+
+// Touchspin
+$touchspin-border-color: $primary;
+
+// Product comments
+$comments-star-color: #f1ab00;
+
+// Alert IE
+$alert-ie-bg-color: #d32f2f;
+$alert-ie-text-color: $white;
+$alert-ie-btn-bg-color: #eea703;
+$alert-ie-btn-text-color: $black;

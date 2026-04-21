@@ -1,0 +1,237 @@
+name: esprit-eleve
+display_name: Esprit Eleve
+version: 2.1.9
+author:
+  name: "Esprit Eleve"
+
+meta:
+  compatibility:
+      from: 8.0.0
+      to: ~
+
+  available_layouts:
+    layout-full-width:
+      name: Full Width
+      description: No side columns, ideal for distraction-free pages such as product pages.
+    layout-both-columns:
+      name: Three Columns
+      description: One large central column and 2 side columns.
+    layout-left-column:
+      name: Two Columns, small left column
+      description: Two columns with a small left column
+    layout-right-column:
+      name: Two Columns, small right column
+      description: Two columns with a small right column
+
+assets:
+  # If you're using this theme as child and you want to load
+  # the parent theme assets, uncomment this line.
+#  use_parent_assets: true
+
+  # The following lines are showing how to load assets in your page
+  # Uncomment and change value to start loading css or js files
+#  css:
+#    all:
+#      - id: custom-lib-style
+#        path: assets/css/custom-lib.css
+#    product:
+#      - id: product-style
+#        path: assets/css/product.css
+#        media: all
+#        priority: 200
+#  js:
+#    cart:
+#      - id: cat-extra-lib
+#        path: assets/js/cart-lib.js
+
+
+global_settings:
+  configuration:
+    PS_IMAGE_QUALITY: png
+  modules:
+   to_enable:
+    - ps_linklist
+    - ps_brandlist
+    - ps_supplierlist
+    - ps_categoryproducts
+    - ps_crossselling
+   to_disable:
+    - productcomments
+  hooks:
+    modules_to_hook:
+      displayAfterBodyOpeningTag:
+        - blockreassurance
+      displayAdminCustomers:
+        - blockwishlist
+      displayCustomerAccount:
+        - blockwishlist
+        - psgdpr
+      displayMyAccountBlock:
+        - blockwishlist
+      displayNav1:
+        - ps_contactinfo
+      displayNav2:
+        - ps_languageselector
+        - ps_currencyselector
+      displayTop:
+        - ps_customersignin
+        - ps_shoppingcart
+      displayNavFullWidth:
+        - ps_mainmenu
+        - blockreassurance
+      displayHome:
+        - ps_imageslider
+        - blockreassurance
+        - ps_featuredproducts
+        - ps_banner
+        - ps_customtext
+        - ps_newproducts
+        - ps_specials
+        - ps_bestsellers
+      displayFooterBefore:
+        - blockreassurance
+        - ps_emailsubscription
+      displayFooter:
+        - ps_contactinfo
+        - ps_linklist
+        - ps_customeraccountlinks
+        - blockwishlist
+      displayFooterAfter:
+        - ps_socialfollow
+        - blockreassurance
+      displayFooterProduct:
+        - ps_categoryproducts
+        - ps_crossselling
+        - ps_viewedproduct
+      displayLeftColumn:
+        - ps_categorytree
+        - ps_brandlist
+        - ps_supplierlist
+        - ps_facetedsearch
+      displaySearch:
+        - ps_searchbar
+      displayProductAdditionalInfo:
+        - ps_sharebuttons
+      displayReassurance:
+        - blockreassurance
+      displayContactContent:
+        - contactform
+      displayContactLeftColumn:
+      - ps_contactinfo
+      displayContactRightColumn:
+      - ps_contactinfo
+      displayProductActions:
+        - blockwishlist
+      displayGDPRConsent:
+        - psgdpr
+
+  image_types:
+    cart_default:
+      width: 100
+      height: 100
+      scope: [products]
+    small_default:
+      width: 98
+      height: 98
+      scope: [products, categories, manufacturers, suppliers]
+    medium_default:
+      width: 452
+      height: 452
+      scope: [products, manufacturers, suppliers]
+    medium_default_2x:
+      width: 904
+      height: 904
+      scope: [products, manufacturers, suppliers]
+    home_default:
+      width: 250
+      height: 250
+      scope: [products]
+    home_default_2x:
+      width: 500
+      height: 500
+      scope: [products]
+    large_default:
+      width: 800
+      height: 800
+      scope: [products, manufacturers, suppliers]
+    large_default_2x:
+      width: 1600
+      height: 1600
+      scope: [products, manufacturers, suppliers]
+    category_default:
+      width: 141
+      height: 180
+      scope: [categories]
+    stores_default:
+      width: 200
+      height: 200
+      scope: [stores]
+    stores_default_2x:
+      width: 400
+      height: 400
+      scope: [stores]
+    product_detail:
+      width: 640
+      height: 640
+      scope: [products]
+    product_detail_2x:
+      width: 1280
+      height: 1280
+      scope: [products]
+    product_zoom:
+      width: 700
+      height: 700
+      scope: [products]
+    product_zoom_2x:
+      width: 1400
+      height: 1400
+      scope: [products]
+    small_default_2x:
+      width: 196
+      height: 196
+      scope: [products, categories, manufacturers, suppliers]
+    cart_default_2x:
+      width: 200
+      height: 200
+      scope: [products]
+    product_miniature:
+      width: 250
+      height: 250
+      scope: [products]
+    product_miniature_2x:
+      width: 500
+      height: 500
+      scope: [products]
+    product_thumb:
+      width: 80
+      height: 80
+      scope: [products]
+    product_thumb_2x:
+      width: 160
+      height: 160
+      scope: [products]
+    category_top:
+      width: 1440
+      height: 400
+      scope: [categories]
+    category_top_2x:
+      width: 2880
+      height: 800
+      scope: [categories]
+    category_card:
+      width: 360
+      height: 250
+      scope: [categories]
+    category_card_2x:
+      width: 720
+      height: 500
+      scope: [categories]
+
+theme_settings:
+  default_layout: layout-full-width
+  layouts:
+    category: layout-left-column
+    best-sales: layout-left-column
+    new-products: layout-left-column
+    prices-drop: layout-left-column
+    contact: layout-left-column

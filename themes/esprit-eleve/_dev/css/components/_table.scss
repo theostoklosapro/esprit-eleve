@@ -1,0 +1,155 @@
+.table {
+    margin-top: $spacer-2;
+    margin-bottom: 40px;
+    overflow: hidden;
+    background-color: $table-bg-color;
+    border-top: 10px solid  $table-border-color;
+    border-right: 25px dashed $table-border-color;
+    border-bottom: 10px dotted $table-border-color;
+    border-left: 25px solid  $table-border-color;
+    border-radius: $border-radius;
+
+    thead {
+        th {
+            border-top: 0;
+            border-bottom: 1px solid $border-color;
+            font-family: $font-title;
+        }
+    }
+
+    th,
+    td {
+        padding: 20px 5px;
+        border-top: 1px solid $border-color;
+        font-weight: 400;
+        color: $c_txt;
+    }
+}
+
+.table-resp {
+    margin-top: $spacer-2;
+    margin-bottom: 40px;
+    background-color: $table-resp-bg-color;
+    border-radius: $border-radius;
+
+    @include media-breakpoint-down(sm) {
+        margin-bottom: 50px;
+    }
+
+    &-item {
+        padding: 30px;
+
+        &:not(:last-child) {
+            border-bottom: 1px solid $border-color;
+        }
+
+        p {
+            margin-bottom: 10px;
+
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+
+        &-links {
+            margin-top: $spacer-2;
+
+            @include media-breakpoint-down(sm) {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            a:not(:last-child) {
+                margin-right: 20px;
+
+                @include media-breakpoint-down(sm) {
+                    margin-right: 0;
+                }
+            }
+        }
+    }
+}
+
+.table-products {
+    td {
+        vertical-align: middle;
+    }
+
+    &-img {
+        width: 120px;
+
+        @include media-breakpoint-down(md) {
+            width: auto;
+        }
+
+        @include media-breakpoint-down(sm) {
+            width: 100px;
+        }
+
+        img {
+            width: 100%;
+        }
+    }
+
+    &-text {
+        padding-left: 60px !important;
+
+        @include media-breakpoint-down(md) {
+            padding-left: $spacer-2 !important;
+        }
+
+        @include media-breakpoint-down(sm) {
+            padding-left: $spacer !important;
+        }
+
+        p,
+        a {
+            margin-bottom: 10px;
+        }
+
+        a {
+            display: inline-block;
+        }
+    }
+
+    &-qty {
+        width: 100px;
+
+        > span {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 35px;
+            height: 35px;
+            border: 1px solid $primary-05;
+            border-radius: 35px;
+        }
+    }
+
+    &-total {
+        width: 120px;
+    }
+
+    &-subtotal-line:not(:first-child) {
+        th,
+        td {
+            padding-top: 0;
+            border-color: transparent;
+        }
+    }
+}
+
+.order-subtotal:not(:last-child) {
+    @include media-breakpoint-down(md) {
+        padding-bottom: 20px;
+    }
+}
+
+.order-return-form {
+    margin-bottom: 40px;
+
+    @include media-breakpoint-down(sm) {
+        margin-bottom: $spacer-2;
+    }
+}

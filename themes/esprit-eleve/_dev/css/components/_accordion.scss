@@ -1,0 +1,36 @@
+.accordion {
+    &-item {
+        + .accordion-item {
+            margin-top: $spacer-2;
+        }
+
+        &__header {
+            padding-bottom: $spacer;
+            border-bottom: 1px solid $border-color;
+            cursor: pointer;
+
+            &__label {
+                position: relative;
+                margin-bottom: 0 !important;
+
+                &::after {
+                    position: absolute;
+                    top: 50%;
+                    right: $spacer;
+                    font-family: icons !important;
+                    font-size: 20px;
+                    -webkit-font-smoothing: antialiased;
+                    -moz-osx-font-smoothing: grayscale;
+                    font-style: normal;
+                    content: $icon-chevron-up;
+                    transform: translateY(-50%);
+                    transition: all .3s ease-out;
+                }
+
+                &.collapsed::after {
+                    transform: translateY(-50%) rotate(180deg);
+                }
+            }
+        }
+    }
+}

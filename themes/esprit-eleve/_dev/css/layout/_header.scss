@@ -1,0 +1,122 @@
+#header.header {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    margin-bottom: 50px;
+
+    @include media-breakpoint-down(md) {
+        top: 0 !important;
+    }
+
+    .header-top {
+        padding: 15px 0;
+        background-color: $header-top-bg-color;
+
+        @include media-breakpoint-down(md) {
+            display: none;
+        }
+
+        &-right {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+
+            > div {
+                + div {
+                    margin-left: $spacer-2;
+                }
+            }
+        }
+    }
+
+    .header-nav {
+        position: relative;
+        transition: all .3s ease;
+
+        @include media-breakpoint-down(md) {
+            padding: $spacer-2 0;
+            background-color: $header-nav-bg-color;
+        }
+
+        &-right {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            position: initial;
+
+            .open-search {
+                margin-left: $spacer-2;
+
+                &.open i::before {
+                    content: $icon-close;
+                }
+            }
+        }
+
+        .logo {
+            @include media-breakpoint-down(sm) {
+                max-width: 130px;
+            }
+        }
+    }
+
+    .header-search {
+        display: none;
+        padding: 20px 0;
+        background-color: $body-bg-color;
+    }
+}
+
+// Responsive elements
+.header-link-resp {
+    @include media-breakpoint-down(md) {
+        @include btn($primary, $secondary-light, 1px solid $primary, $border-radius, 20px, $primary-dark, $secondary-light, 1px solid $primary-dark);
+
+        width: max-content;
+        margin-bottom: $spacer-2;
+        font-size: $fs_small;
+        line-height: $fs_small + 2;
+        outline: none;
+        box-shadow: none;
+
+        &:focus,
+        &:hover,
+        &:active {
+            outline: none;
+            box-shadow: none !important;
+        }
+
+        > a {
+            display: flex;
+            flex-direction: row-reverse;
+            color: $header-link-resp-color;
+
+            &:hover,
+            &:active,
+            &:focus {
+                color: $header-link-resp-color;
+            }
+        }
+
+        i {
+            margin-left: 10px;
+        }
+    }
+}
+
+// Home header
+#index #header {
+    margin-bottom: 0;
+}
+// Checkout header
+#checkout {
+    #header {
+        padding: 35px 0;
+
+        .header-checkout {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    }
+}

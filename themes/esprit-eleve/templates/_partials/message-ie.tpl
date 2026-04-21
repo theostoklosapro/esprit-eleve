@@ -1,0 +1,5 @@
+<!-- START Message IE 10 or Less -->
+{assign var="msg_ie" value='<div id="alert-ie" class="c-content-white"><p>Oups, votre navigateur n’est pas à jour et vous pourriez rencontrer des problèmes de navigation sur le site.<br>Suivez un de ces liens pour y remédier :</p><br><div><a href="https://www.google.com/chrome/" target="_blank" class="browser browser-chrome"><span>Google Chrome</span></a><a href="https://www.mozilla.org/fr/firefox/new/" target="_blank" class="browser browser-firefox"><span>Mozilla Firefox</span></a><a href="https://www.microsoft.com/fr-fr/windows/microsoft-edge" target="_blank" class="browser browser-edge"><span>Microsoft Edge</span></a></div><br><button class="btn js-alert-ie" type="button">Fermer</button></div>'}
+<!--[if IE]>{$msg_ie nofilter}<![endif]-->
+<script>if (navigator.appVersion.indexOf("MSIE 10") !== -1 || navigator.appVersion.indexOf('Trident/') > -1) { document.write('{$msg_ie nofilter}'); }</script>
+<!-- END Message IE 10 or Less -->
