@@ -1,6 +1,7 @@
 # Tout ignorer par défaut
 /*
 /.*
+._*
 
 # Sauf la racine contrôlée ci-dessous
 !/.gitignore
