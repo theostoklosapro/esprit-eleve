@@ -1,0 +1,299 @@
+// Global
+.page-account {
+    h1 {
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .page-footer {
+        margin-top: 20px;
+    }
+
+    .page-footer-customer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 30px;
+
+        @include media-breakpoint-down(sm) {
+            flex-direction: column-reverse;
+            margin-top: 20px;
+        }
+
+        .btn {
+            @include media-breakpoint-down(sm) {
+                width: 100%;
+            }
+
+            + .btn {
+                @include media-breakpoint-down(sm) {
+                    margin-bottom: 20px;
+                }
+            }
+        }
+    }
+
+    .form-footer {
+        padding-top: 30px;
+
+        @include media-breakpoint-down(sm) {
+            padding-top: 10px;
+        }
+
+        &-right {
+            float: right;
+            padding-top: 25px;
+
+            @include media-breakpoint-down(sm) {
+                float: none;
+                padding-top: 10px;
+                text-align: right;
+            }
+        }
+
+        .btn {
+            @include media-breakpoint-down(sm) {
+                width: 100%;
+            }
+        }
+    }
+}
+
+// Inscription
+.already-registered {
+    align-items: center;
+    margin-right: -100px;
+    margin-bottom: $spacer-2;
+    margin-left: -100px;
+
+    @include media-breakpoint-down(md) {
+        margin-right: -50px;
+        margin-left: -50px;
+    }
+
+    @include media-breakpoint-down(sm) {
+        margin-right: 0;
+        margin-left: 0;
+    }
+}
+
+// Reinitialisation de mot de passe
+.forgot-password {
+    margin-top: -10px;
+}
+
+.send-renew-password-link {
+    margin: -20px -100px 30px;
+    text-align: center;
+
+    @include media-breakpoint-down(md) {
+        margin-right: -50px;
+        margin-left: -50px;
+    }
+
+    @include media-breakpoint-down(sm) {
+        margin-right: 0;
+        margin-left: 0;
+    }
+}
+
+// Mon compte
+.account-links {
+    .link-item {
+        justify-content: center;
+        height: 100%;
+        font-family: $font-title;
+        text-align: center;
+
+        i {
+            margin: 0 auto $spacer;
+            font-size: 30px;
+        }
+    }
+
+    > [class^='col'] {
+        @include media-breakpoint-down(sm) {
+            margin-bottom: 10px;
+        }
+    }
+
+    #psgdpr-link {
+        display: flex;
+        align-items: center;
+
+        @include media-breakpoint-down(sm) {
+            margin-top: $spacer-2;
+            margin-bottom: $spacer-2;
+        }
+    }
+
+    .account-link-logout {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        margin-right: 0;
+        margin-bottom: $spacer-2;
+        margin-left: auto;
+
+        @include media-breakpoint-down(sm) {
+            justify-content: center;
+            margin-right: auto;
+        }
+    }
+}
+
+// Informations personnelles
+#identity {
+    #wrapper {
+        .form-fields {
+            display: flex;
+            flex-wrap: wrap;
+            margin-right: -$spacer;
+            // margin-bottom: 20px;
+            margin-left: -$spacer;
+        }
+
+        .form-group {
+            padding: 0 $spacer;
+        }
+
+        .form-group-type {
+            &-text,
+            &-email,
+            &-password {
+                flex: 0 0 50%;
+                max-width: 50%;
+
+                @include media-breakpoint-down (md) {
+                    flex: 0 0 100%;
+                    max-width: 100%;
+                    margin-left: 0;
+                }
+            }
+
+            &-radio-buttons,
+            &-checkbox {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+
+            &-checkbox {
+                margin-top: $spacer-2;
+
+                + .form-group-type-checkbox {
+                    margin-top: 0;
+                }
+            }
+        }
+    }
+}
+
+// Adresses
+#addresses {
+    .addresses-list {
+        margin-bottom: -10px;
+    }
+}
+
+#address {
+    .form-footer-right {
+        padding-top: 5px;
+    }
+}
+
+// Historique de commandes, avoirs
+#history {
+    .order-actions {
+        a:not(:last-child) {
+            margin-right: 20px;
+
+            @include media-breakpoint-down(lg) {
+                display: inline-block;
+                margin-bottom: 10px;
+            }
+        }
+    }
+}
+
+.table-order-slip {
+    thead {
+        th {
+            width: 25%;
+        }
+    }
+}
+
+#history,
+#order-slip,
+#discount,
+#order-detail,
+#guest-tracking {
+    .page-footer-customer {
+        justify-content: center;
+    }
+}
+
+.order-detail {
+    &-infos {
+        margin-bottom: 40px;
+        font-family: $font-title;
+        text-align: center;
+
+        @include media-breakpoint-down(sm) {
+            margin-bottom: $spacer-2;
+        }
+
+        p {
+            margin-bottom: 10px;
+        }
+
+        &-btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: $spacer-2;
+
+            @include media-breakpoint-down(md) {
+                flex-direction: column;
+            }
+
+            a:not(:last-child) {
+                margin-right: 20px;
+
+                @include media-breakpoint-down(md) {
+                    margin-right: 0;
+                    margin-bottom: $spacer;
+                }
+            }
+        }
+    }
+
+    &-addresses {
+        margin-bottom: 40px;
+
+        @include media-breakpoint-down(md) {
+            > div:first-child {
+                margin-bottom: $spacer-2;
+            }
+        }
+
+        @include media-breakpoint-down(sm) {
+            margin-bottom: $spacer-2;
+        }
+    }
+}
+
+#order-detail,
+#guest-tracking {
+    .btn {
+        @include media-breakpoint-down(sm) {
+            width: 100%;
+        }
+    }
+
+    .table-resp {
+        @include media-breakpoint-down(sm) {
+            margin-bottom: $spacer-2;
+        }
+    }
+}

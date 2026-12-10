@@ -1,0 +1,89 @@
+@font-face {
+    font-family: icons;
+    src: url('.././webfonts/icons.eot?t=1777381357076'); /* IE9 */
+    src:
+        url('.././webfonts/icons.eot?t=1777381357076#iefix') format('embedded-opentype'), 
+        url('.././webfonts/icons.woff2?t=1777381357076') format('woff2'),
+        url('.././webfonts/icons.woff?t=1777381357076') format('woff'),
+        url('.././webfonts/icons.ttf?t=1777381357076') format('truetype'), 
+        url('.././webfonts/icons.svg?t=1777381357076#icons') format('svg'); /* iOS 4.1- */
+}
+
+[class^='icon-'],
+[class*=' icon-'] {
+    font-family: icons !important;
+    font-size: 20px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-style: normal;
+}
+
+.icon-alert::before { content: '\ea01'; }
+.icon-arrow-right::before { content: '\ea02'; }
+.icon-cart::before { content: '\ea03'; }
+.icon-check-circle::before { content: '\ea04'; }
+.icon-check::before { content: '\ea05'; }
+.icon-chevron-down::before { content: '\ea06'; }
+.icon-chevron-left::before { content: '\ea07'; }
+.icon-chevron-right::before { content: '\ea08'; }
+.icon-chevron-up::before { content: '\ea09'; }
+.icon-close::before { content: '\ea0a'; }
+.icon-doc::before { content: '\ea0b'; }
+.icon-download::before { content: '\ea0c'; }
+.icon-edit::before { content: '\ea0d'; }
+.icon-exit::before { content: '\ea0e'; }
+.icon-eye-off::before { content: '\ea0f'; }
+.icon-eye::before { content: '\ea10'; }
+.icon-facebook::before { content: '\ea11'; }
+.icon-gift::before { content: '\ea12'; }
+.icon-heart::before { content: '\ea13'; }
+.icon-help::before { content: '\ea14'; }
+.icon-instagram::before { content: '\ea15'; }
+.icon-mail::before { content: '\ea16'; }
+.icon-pinmap-plus::before { content: '\ea17'; }
+.icon-pinmap::before { content: '\ea18'; }
+.icon-pinterest::before { content: '\ea19'; }
+.icon-promo::before { content: '\ea1a'; }
+.icon-rss::before { content: '\ea1b'; }
+.icon-scan::before { content: '\ea1c'; }
+.icon-search::before { content: '\ea1d'; }
+.icon-trash::before { content: '\ea1e'; }
+.icon-twitter::before { content: '\ea1f'; }
+.icon-upload::before { content: '\ea20'; }
+.icon-user::before { content: '\ea21'; }
+.icon-zoom::before { content: '\ea22'; }
+
+$icon-alert: '\ea01';
+$icon-arrow-right: '\ea02';
+$icon-cart: '\ea03';
+$icon-check-circle: '\ea04';
+$icon-check: '\ea05';
+$icon-chevron-down: '\ea06';
+$icon-chevron-left: '\ea07';
+$icon-chevron-right: '\ea08';
+$icon-chevron-up: '\ea09';
+$icon-close: '\ea0a';
+$icon-doc: '\ea0b';
+$icon-download: '\ea0c';
+$icon-edit: '\ea0d';
+$icon-exit: '\ea0e';
+$icon-eye-off: '\ea0f';
+$icon-eye: '\ea10';
+$icon-facebook: '\ea11';
+$icon-gift: '\ea12';
+$icon-heart: '\ea13';
+$icon-help: '\ea14';
+$icon-instagram: '\ea15';
+$icon-mail: '\ea16';
+$icon-pinmap-plus: '\ea17';
+$icon-pinmap: '\ea18';
+$icon-pinterest: '\ea19';
+$icon-promo: '\ea1a';
+$icon-rss: '\ea1b';
+$icon-scan: '\ea1c';
+$icon-search: '\ea1d';
+$icon-trash: '\ea1e';
+$icon-twitter: '\ea1f';
+$icon-upload: '\ea20';
+$icon-user: '\ea21';
+$icon-zoom: '\ea22';

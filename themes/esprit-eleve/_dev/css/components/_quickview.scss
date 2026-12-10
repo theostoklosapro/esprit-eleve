@@ -1,0 +1,29 @@
+.quickview {
+    .modal-dialog {
+        @include media-breakpoint-down(lg) {
+            max-width: calc(100vw - 2 * $spacer-2);
+        }
+    }
+
+    .modal-body {
+        padding: $spacer-2 50px;
+
+        @include media-breakpoint-down(md) {
+            padding: $spacer-2;
+        }
+
+        .product-images-container {
+            @include media-breakpoint-down(md) {
+                margin-bottom: $spacer-2;
+            }
+        }
+
+        .product-layer-zoom {
+            display: none !important;
+        }
+    }
+
+    .modal-footer {
+        padding-bottom: $spacer-2;
+    }
+}

@@ -1,0 +1,16 @@
+.carousel a {
+    display: block;
+
+    &:not(:first-child) {
+        display: none;
+    }
+}
+
+.slider-caption {
+    max-width: 340px;
+    position: absolute;
+    top: 10%;
+    left: 90px;
+    margin-bottom: 0;
+    color: #ffffff;
+}

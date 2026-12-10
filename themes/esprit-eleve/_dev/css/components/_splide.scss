@@ -1,0 +1,54 @@
+.splide {
+    &__slide {
+        img {
+            width: 100%;
+        }
+    }
+
+    &__arrow {
+        @include btn($primary, $secondary-light, 1px solid $primary, $border-radius, 9px, $primary-dark, $secondary-light, 1px solid $primary-dark);
+
+        width: auto;
+        height: auto;
+        opacity: 1;
+
+        &:hover:not(:disabled) {
+            opacity: 1;
+        }
+
+        svg {
+            display: none;
+        }
+
+        &::before {
+            font-family: icons !important;
+            font-size: $fs-icon-regular;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            font-style: normal;
+            line-height: $lh-icon-regular;
+        }
+
+        &--prev {
+            &::before {
+                content: $icon-chevron-left;
+            }
+        }
+
+        &--next {
+            &::before {
+                content: $icon-chevron-right;
+            }
+        }
+    }
+
+    &__track--nav > .splide__list > .splide__slide.is-active {
+        border: 2px solid $splide-active-border-color;
+    }
+}
+
+.splide-center {
+    &:not(.is-overflow) .splide__list {
+        justify-content: center;
+    }
+}

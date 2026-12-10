@@ -1,0 +1,46 @@
+// Category tree
+.categorytree {
+    margin-bottom: $spacer-2;
+
+    li.h1:last-child {
+        margin-bottom: 0;
+    }
+
+    &-submenu {
+        .categorytree-submenu {
+            padding-left: $spacer;
+            margin-top: $spacer;
+        }
+
+        &_item {
+            + .categorytree-submenu_item {
+                margin-top: $spacer;
+            }
+
+            &_line {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+        }
+    }
+
+    &-icon {
+        margin-left: 5px;
+
+        &:not(.collapsed) {
+            i {
+                transform: rotate(180deg);
+            }
+        }
+    }
+}
+
+// Brand & supplier list
+.brandlist {
+    margin-bottom: $spacer-2;
+
+    li + li {
+        margin-top: $spacer;
+    }
+}

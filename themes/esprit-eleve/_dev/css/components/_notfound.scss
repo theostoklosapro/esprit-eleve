@@ -1,0 +1,23 @@
+.page-wrapper--pagenotfound {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    text-align: center;
+
+    @include media-breakpoint-down(sm) {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    h1 {
+        font-size: $h1-biggest-font-size;
+        line-height: $h1-biggest-line-height;
+    }
+
+    .page-not-found-btn {
+        margin-top: 45px;
+
+        @include media-breakpoint-down(sm) {
+            margin-top: $spacer-2;
+        }
+    }
+}

@@ -1,0 +1,113 @@
+.social-sharing {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: $spacer-2;
+}
+
+.social-sharing--product {
+    align-items: center;
+    margin: $spacer-2 0 $spacer;
+}
+
+.modal .social-sharing--product {
+    margin: 0;
+}
+
+.social-share-btn {
+    display: block;
+    width: 40px;
+    height: 40px;
+    margin: 0 $spacer-0_5;
+    background-color: $primary;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: 25px !important;
+    border-radius: $border-radius;
+
+    @include media-breakpoint-down(sm) {
+        margin-bottom: $spacer-0_5;
+    }
+
+    &.facebook {
+        background-image: url('../backgrounds/facebook.svg');
+    }
+
+    &.twitter {
+        background-image: url('../backgrounds/twitter.svg');
+    }
+
+    &.linkedin {
+        background-image: url('../backgrounds/linkedin.svg');
+    }
+
+    &.pinterest {
+        background-image: url('../backgrounds/pinterest.svg');
+    }
+
+    &.rss {
+        background-image: url('../backgrounds/rss.svg');
+    }
+
+    &.youtube {
+        background-image: url('../backgrounds/youtube.svg');
+    }
+
+    &.vimeo {
+        background-image: url('../backgrounds/vimeo.svg');
+    }
+
+    &.instagram {
+        background-image: url('../backgrounds/instagram.svg');
+    }
+}
+
+.social-share-btn--product {
+    background-color: #ffffff;
+    background-size: 80%;
+    border-radius: 50%;
+    transition: box-shadow .3s ease-in-out;
+
+    @extend .shadow-sm;
+
+    &.facebook {
+        background-image: url('../backgrounds/facebook-gray.svg');
+
+        &:hover {
+            background-image: url('../backgrounds/facebook-blue.svg');
+        }
+    }
+
+    &.twitter {
+        background-image: url('../backgrounds/twitter-gray.svg');
+
+        &:hover {
+            background-image: url('../backgrounds/twitter-blue.svg');
+        }
+    }
+
+    &.googleplus {
+        background-image: url('../backgrounds/gplus-gray.svg');
+
+        &:hover {
+            background-image: url('../backgrounds/gplus-blue.svg');
+        }
+    }
+
+    &.pinterest {
+        background-image: url('../backgrounds/pinterest-gray.svg');
+
+        &:hover {
+            background-image: url('../backgrounds/pinterest-blue.svg');
+        }
+    }
+}
+
+.social-share-btn--footer {
+    transition: background-color .3s ease-in-out;
+
+    // &:hover {
+    //     background-color: theme-color('secondary');
+    // }
+}

@@ -1,0 +1,75 @@
+@font-face {
+    font-family: 'Material Icons';
+    font-style: normal;
+    font-weight: 400;
+    src: url('~material-design-icons/iconfont/MaterialIcons-Regular.eot'); /* For IE6-8 */
+    src:
+        local('Material Icons'),
+        local('MaterialIcons-Regular'),
+        url('~material-design-icons/iconfont/MaterialIcons-Regular.woff2') format('woff2'),
+        url('~material-design-icons/iconfont/MaterialIcons-Regular.woff') format('woff'),
+        url('~material-design-icons/iconfont/MaterialIcons-Regular.ttf') format('truetype');
+}
+
+.material-icons {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    font-family: 'Material Icons';
+    font-size: $font-size-base*$line-height-base;  /* Preferred icon size */
+
+    /* Support for all WebKit browsers. */
+    -webkit-font-smoothing: antialiased;
+
+    /* Support for Firefox. */
+    -moz-osx-font-smoothing: grayscale;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: normal;
+
+    /* Support for Safari and Chrome. */
+    text-rendering: optimizelegibility;
+    text-transform: none;
+    word-wrap: normal;
+    white-space: nowrap;
+    vertical-align: top;
+    direction: ltr;
+
+    /* Support for IE. */
+    font-feature-settings: 'liga';
+}
+//fix height
+.material-icons + span {
+    display: inline-block;
+}
+
+.small .material-icons,
+.btn-sm .material-icons {
+    font-size: $fs_small;
+    line-height: $line-height-base;
+}
+
+.btn-lg .material-icons {
+    font-size: $font-size-lg*$btn-line-height-lg;
+}
+
+.material-icons.md-18 {
+    font-size: 18px;
+    line-height: 1;
+}
+
+.material-icons.md-24 {
+    font-size: 24px;
+    line-height: 1;
+}
+
+.material-icons.md-36 {
+    font-size: 36px;
+    line-height: 1;
+}
+
+.material-icons.md-48 {
+    font-size: 48px;
+    line-height: 1;
+}

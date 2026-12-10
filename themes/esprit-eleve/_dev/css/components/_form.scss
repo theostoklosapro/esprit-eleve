@@ -1,0 +1,366 @@
+// Form
+.form-group {
+    margin-bottom: 20px;
+}
+
+label,
+.label {
+    margin-bottom: 0;
+    font-family: $font-title;
+    line-height: $h4-line-height;
+
+    + .form-control,
+    + .form-group-btn-container,
+    + .select-replace,
+    + .custom-radio-label {
+        margin-top: $spacer;
+    }
+}
+
+.custom-radio-label,
+.custom-checkbox label {
+    font-family: $font-text;
+}
+
+input.form-control,
+textarea {
+    &::placeholder {
+        font-size: $fs_normal;
+        line-height: $normal-line-height;
+        color: $c_txt !important;
+        opacity: .5 !important;
+    }
+}
+
+textarea {
+    width: 100%;
+}
+
+.form-control {
+    height: 60px;
+    padding: 20px;
+    background-color: $white-05;
+    border: 1px solid $white-05;
+    border-radius: $border-radius;
+    font-size: $fs_normal;
+    line-height: $normal-line-height;
+    color: $c_txt;
+    box-shadow: none !important;
+
+    &:focus,
+    &:active {
+        background-color: $white-05;
+    }
+
+    &:disabled {
+        background-color: $gray-300;
+    }
+}
+
+.form-text {
+    margin-top: 10px;
+    color: $c_txt;
+    opacity: .5;
+}
+
+input[type='checkbox'],
+input[type='radio'],
+select {
+    display: none !important;
+    width: auto !important;
+}
+
+.form-group-btn-container {
+    position: relative;
+
+    .form-control {
+        padding: 20px 60px 20px 20px;
+    }
+
+    .form-group-btn {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    }
+}
+
+// Select replace
+.select-replace {
+    position: relative;
+    border: 0;
+    border-radius: $border-radius;
+
+    &.select-replace-ib {
+        display: inline-block;
+    }
+
+    select {
+        appearance: none;
+    }
+
+    &-small {
+        .select-replace-value {
+            padding: 12px 50px 12px 20px;
+            font-size: $fs_small;
+            line-height: $small-line-height;
+
+            &::after {
+                right: 20px;
+            }
+        }
+
+        .select-replace-drop span {
+            padding: 10px;
+        }
+    }
+
+    &-white {
+        .select-replace-value {
+            background-color: $primary;
+        }
+    }
+}
+
+.select-replace-value {
+    display: block;
+    position: relative;
+    padding: 20px 70px 20px 20px;
+    background-color: transparent;
+    border: 1px solid $primary;
+    border-radius: $border-radius;
+    font-size: $fs_normal;
+    line-height: $normal-line-height;
+    cursor: pointer;
+
+    &::after {
+        // height: 100%;
+        position: absolute;
+        top: 50%;
+        right: 25px;
+        font-family: icons;
+        font-size: $fs_icon;
+        content: $icon-chevron-down;
+        transform: translateY(-50%);
+        transition: all .3s ease;
+    }
+
+    &.open {
+        background-color: transparent;
+        border-color: $primary-dark;
+
+        &::after {
+            transform: translateY(-50%) rotate(180deg);
+        }
+    }
+
+    img {
+        max-height: 20px;
+        margin-right: 10px;
+    }
+}
+
+.select-replace-drop {
+    display: none;
+    width: 100%;
+    // max-height: 150px;
+    max-height: 250px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 5;
+    overflow-x: hidden;
+    overflow-y: scroll !important;
+    background-color: $primary;
+    border: 0;
+    border-top: none;
+    border-bottom-right-radius: $border-radius;
+    border-bottom-left-radius: $border-radius;
+
+    span {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        padding: 20px;
+        background-color: $primary;
+        font-size: $fs_small;
+        line-height: $small-line-height;
+        cursor: pointer;
+        transition: all .3s ease;
+
+        &:hover,
+        &.selected {
+            background-color: $primary-dark;
+        }
+
+        img {
+            max-height: 20px;
+            margin-right: 10px;
+        }
+    }
+}
+
+// Checkbox replace
+
+.custom-checkbox {
+    position: relative;
+    word-break: break-word;
+
+    input[type='checkbox'] {
+        + span.checkbox-checked {
+            display: inline-block;
+            width: 15px;
+            height: 15px;
+            margin-right: 5px;
+            border: 1px solid $radio-border-color;
+            border-radius: 5px;
+            vertical-align: middle;
+            pointer-events: none;
+            cursor: pointer;
+            transition: background-color .3s ease;
+        }
+
+        &:checked + span.checkbox-checked {
+            background-color: $radio-bg-color;
+        }
+    }
+
+    label {
+        text-align: left;
+        cursor: pointer;
+    }
+
+    &.custom-checkbox-color {
+        input:checked + span.checkbox-checked {
+            position: relative;
+
+            &::after {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 10px;
+                height: 10px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                background-color: $radio-bg-color;
+                border-radius: 3px;
+                font-family: icons;
+                content: '';
+                transform: translate(-50%, -50%);
+            }
+        }
+    }
+}
+
+// Radio replace
+.custom-radio-label {
+    cursor: pointer;
+}
+
+.radio-inline {
+    + .radio-inline {
+        margin-left: $spacer-2;
+    }
+}
+
+.custom-radio {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    position: relative;
+    margin-right: 5px;
+    background-color: transparent;
+    border: 1px solid $radio-border-color;
+    border-radius: 50%;
+    vertical-align: middle;
+
+    input[type='radio'] {
+        + span {
+            display: block;
+            width: 9px;
+            height: 9px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            background-color: $radio-bg-color;
+            border-radius: 50%;
+            content: '';
+            opacity: 0;
+            transform: translate(-50%, -50%);
+            transition: opacity .3s ease;
+        }
+
+        &:checked + span {
+            opacity: 1;
+        }
+    }
+}
+
+// Input file
+.custom-file {
+    height: 60px;
+    margin-top: $spacer;
+
+    &-label {
+        display: flex;
+        align-items: center;
+        height: 60px;
+        padding-right: 60px;
+        background-color: transparent;
+        border: 1px dashed $primary-05;
+        border-radius: $border-radius;
+        color: $c_txt;
+        word-break: break-all;
+        cursor: pointer;
+    }
+
+    &-input {
+        height: 100%;
+        cursor: pointer;
+
+        ~ .custom-file-label[data-browse]::after {
+            display: flex;
+            align-items: center;
+            height: 100%;
+            right: 15px;
+            padding: 5px;
+            background: transparent;
+            border: none;
+            font-family: icons !important;
+            font-size: 20px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            font-style: normal;
+            color: $c_txt;
+            content: $icon-upload;
+        }
+
+        &:focus ~ .custom-file-label {
+            box-shadow: none;
+        }
+    }
+}
+
+// Password
+.password-requirements > p {
+    display: flex;
+    color: $danger;
+
+    &.success {
+        color: $success;
+    }
+
+    i {
+        width: 24px;
+        margin-right: 10px;
+    }
+}
+
+.progress {
+    background: $gray-100;
+
+    &-bar {
+        height: 20px;
+        transition: .25s ease-out;
+    }
+}

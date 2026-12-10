@@ -1,0 +1,429 @@
+.fade-in {
+    opacity: 0;
+    transition: opacity .8s ease-out;
+
+    &.visible {
+        opacity: 1;
+    }
+}
+
+.fade-in-from-bottom {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity .8s ease-out, transform .8s ease-out;
+
+    &.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-from-left {
+    opacity: 0;
+    transform: translateX(-100px);
+    transition: opacity .8s ease-out, transform .8s ease-out;
+
+    &.visible {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.fade-in-from-right {
+    opacity: 0;
+    transform: translateX(100px);
+    transition: opacity .8s ease-out, transform .8s ease-out;
+
+    &.visible {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.fade-in-out-from-left {
+    opacity: 0;
+    transform: translateX(-100px);
+    transition: opacity .8s ease-out, transform .8s ease-out;
+
+    &.visible {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.fade-in-out-from-right {
+    opacity: 0;
+    transform: translateX(100px);
+    transition: opacity .8s ease-out, transform .8s ease-out;
+
+    &.visible {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.anim-image-slide {
+    position: relative;
+    overflow: hidden;
+    background-color: $secondary;
+    border-radius: $border-radius;
+
+    img {
+        width: 100%;
+        height: auto;
+        transform: translate3d(0, 0, 0) scale3d(1.3, 1.3, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(10deg, 0deg);
+        transition: transform 1s ease-out;
+    }
+
+    &-cover {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        background-color: $secondary;
+        transform: translate3d(0%, 0, 0) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg);
+        transition: transform 1s cubic-bezier(.43, .17, .45, 1.08);
+    }
+
+    &.visible {
+        img {
+            transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg);
+        }
+
+        .anim-image-slide-cover {
+            transform: translate3d(100%, 0, 0) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg);
+            // display: block;
+            transform-style: preserve-3d;
+        }
+    }
+}
+
+.animated-icon {
+    display: inline-block;
+}
+
+.animation-shaking:hover {
+    .animated-icon {
+        animation: animationShaking .5s;
+    }
+}
+
+.animation-jump:hover {
+    .animated-icon {
+        animation: animationJump 1s ease-in-out;
+    }
+}
+
+.animation-race {
+    .animated-icons {
+        display: inline-flex;
+        position: relative;
+        overflow: hidden;
+
+        .second-animated-icon {
+            position: absolute;
+            left: -300%;
+            transform-origin: bottom right;
+        }
+    }
+
+    &:hover {
+        .main-animated-icon {
+            animation: animationRaceMainIcon 1s ease;
+        }
+
+        .second-animated-icon {
+            animation: animationRaceSecondIcon 1s ease;
+        }
+    }
+}
+
+.animation-rise-and-fall:not(.open-search.open):hover {
+    .animated-icon {
+        animation: animationRiseAndFall 1s ease-in-out;
+        transform-origin: bottom right;
+    }
+}
+
+.animation-zoom-in-out:hover {
+    .animated-icon {
+        animation: animationZoomInOut 1s ease-in-out;
+    }
+}
+
+.animation-btn-elevation {
+    max-width: fit-content;
+    position: relative;
+    transition: all ease .3s;
+
+    &:hover {
+        transform: translateY(-10px);
+    }
+}
+
+.animation-btn-underline {
+    display: flex;
+    align-items: center;
+    max-width: fit-content;
+
+    &:hover {
+        .text-underline {
+            opacity: 1;
+            transform: translateY(1px);
+        }
+    }
+
+    .text-container {
+        position: relative;
+    }
+
+    .text-underline {
+        display: inline-block;
+        width: 100%;
+        height: 1px;
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        background: $white;
+        opacity: 0;
+        transform: translateY(5px);
+        transition: all ease .3s;
+    }
+}
+
+.animation-btn-replace {
+    position: relative;
+    overflow: hidden;
+
+    > span {
+        display: flex;
+        align-items: center;
+        position: relative;
+        top: 0;
+
+        &.btnanim {
+            animation: .3s btnanim ease-in-out;
+
+            &reset {
+                animation: .3s btnanimreset ease-in-out;
+            }
+        }
+    }
+}
+
+.animation-btn-splash {
+    display: block;
+    max-width: fit-content;
+    position: relative;
+    padding: 20px 30px;
+    overflow: hidden;
+    border: 1px solid $primary;
+    border-radius: $border-radius;
+    transition: all ease .3s;
+
+    &:hover {
+        color: $white;
+
+        .btn-bg {
+            opacity: 1;
+            scale: 2.2;
+        }
+    }
+
+    .btn-bg {
+        display: block;
+        width: 100%;
+        position: absolute;
+        z-index: -1;
+        background: $primary;
+        border-radius: 100px;
+        opacity: 0;
+        transition: scale ease .3s, opacity ease .3s;
+        scale: 0;
+        aspect-ratio: 1;
+    }
+}
+
+// Keyframes
+@keyframes animationShaking {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(10deg);
+    }
+
+    50% {
+        transform: rotate(-10deg);
+    }
+
+    75% {
+        transform: rotate(5deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes animationJump {
+    0% {
+        transform: translateY(0);
+    }
+
+    10% {
+        transform: translateY(-6px);
+    }
+
+    20% {
+        transform: rotate(10deg) translateY(-6px);
+    }
+
+    30% {
+        transform: rotate(-10deg) translateY(-6px);
+    }
+
+    50% {
+        transform: rotate(10deg) translateY(-6px);
+    }
+
+    60% {
+        transform: translateY(-6px);
+    }
+
+    80% {
+        transform: translateY(0);
+    }
+
+    90% {
+        transform: translateY(-2px);
+    }
+
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+}
+
+@keyframes animationRaceMainIcon {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(200%);
+    }
+}
+
+@keyframes animationRaceSecondIcon {
+    0% {
+        left: -200%;
+        transform: rotate(0deg);
+    }
+
+    70% {
+        transform: rotate(20deg);
+    }
+
+    80% {
+        transform: rotate(0);
+    }
+
+    90% {
+        transform: rotate(4deg);
+    }
+
+    100% {
+        left: 0;
+        transform: rotate(0);
+    }
+}
+
+@keyframes animationRiseAndFall {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(22deg);
+    }
+
+    70% {
+        transform: rotate(22deg);
+    }
+
+    80% {
+        transform: rotate(-5deg);
+    }
+
+    90% {
+        transform: rotate(5deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes animationZoomInOut {
+    0% {
+        transform: scale(1);
+    }
+
+    25% {
+        transform: scale(.9);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    75% {
+        transform: scale(.95);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes btnanim {
+    0% {
+        top: 0;
+    }
+
+    50% {
+        top: -30px;
+        opacity: .3;
+    }
+
+    51% {
+        top: 30px;
+        opacity: 1;
+    }
+
+    100% {
+        top: 0;
+    }
+}
+
+@keyframes btnanimreset {
+    0% {
+        top: 0;
+    }
+
+    50% {
+        top: 30px;
+        opacity: 1;
+    }
+
+    51% {
+        top: -30px;
+        opacity: .3;
+    }
+
+    100% {
+        top: 0;
+    }
+}

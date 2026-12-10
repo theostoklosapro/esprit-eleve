@@ -1,0 +1,48 @@
+.ps-alert-error,
+.ps-alert-success {
+    margin-bottom: $spacer-2;
+    text-align: center;
+
+    .item {
+        padding: $spacer;
+        margin: $spacer 0;
+        border-radius: $border-radius;
+    }
+}
+
+.ps-alert-error {
+    .item {
+        border: 1px solid $danger;
+        color: $danger;
+    }
+}
+
+.ps-alert-success {
+    .item {
+        background-color: $alert-success-bg-color;
+        border: 1px solid $alert-success-bg-color;
+        color: $alert-success-text-color;
+    }
+}
+
+.alert {
+    margin-bottom: $spacer-2;
+    background-color: transparent;
+    border-radius: $border-radius;
+    text-align: center;
+
+    ul {
+        margin-bottom: 0;
+    }
+
+    &-danger {
+        border-color: $danger;
+        color: $danger;
+    }
+
+    &-success {
+        background-color: $alert-success-bg-color;
+        border-color: $alert-success-bg-color;
+        color: $alert-success-text-color;
+    }
+}

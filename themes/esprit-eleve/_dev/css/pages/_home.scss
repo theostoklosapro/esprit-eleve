@@ -1,0 +1,12 @@
+//home content spacing
+.page-home {
+    background: $home-bg-gradient;
+
+    & > *:not(:last-child) {
+        margin-bottom: $spacer-3;
+    }
+}
+
+#index {
+    background: transparent;
+}

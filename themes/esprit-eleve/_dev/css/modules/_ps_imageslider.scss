@@ -1,0 +1,90 @@
+.homeslider-container {
+    float: none !important;
+    margin-bottom: 0 !important;
+
+    .rslides {
+        &:not(.homeslider) {
+            li:not(:first-child) {
+                display: none;
+            }
+        }
+    }
+
+    .slide {
+        .caption {
+            max-width: 40%;
+            position: absolute;
+            bottom: $spacer-2;
+            left: 50px;
+            padding: 0;
+            background-color: transparent;
+            color: $white;
+
+            @include media-breakpoint-down(md) {
+                max-width: none;
+                position: relative;
+                bottom: auto;
+                left: 0;
+                padding: $spacer-2;
+                color: $c_txt;
+            }
+
+            @include media-breakpoint-down(sm) {
+                padding: $spacer $spacer $spacer-2;
+            }
+        }
+    }
+
+    .homeslider_nav {
+        width: 42px;
+        height: 42px;
+        top: auto;
+        bottom: 20px;
+        left: auto;
+        z-index: 2;
+        background: $slider-ps-nav-bg-color;
+        border: 1px solid $slider-ps-nav-bg-color;
+        border-radius: $border-radius;
+        text-indent: 0;
+        opacity: 1;
+
+        @include media-breakpoint-down(md) {
+            bottom: 0;
+        }
+
+        &:hover {
+            background-color: $slider-ps-nav-hover-bg-color;
+            border: 1px solid $slider-ps-nav-hover-bg-color;
+        }
+
+        &::before {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            font-family: icons !important;
+            font-size: 20px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            font-style: normal;
+            color: $white;
+            transform: translate(-50%, -50%);
+        }
+
+        &.prev {
+            right: 35px;
+            transform: translateX(-100%);
+
+            &::before {
+                content: $icon-chevron-left;
+            }
+        }
+
+        &.next {
+            right: 20px;
+
+            &::before {
+                content: $icon-chevron-right;
+            }
+        }
+    }
+}

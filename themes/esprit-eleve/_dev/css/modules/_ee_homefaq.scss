@@ -1,0 +1,10 @@
+.ee-homefaq {
+    padding: $spacer-3 0;
+    border-top: 1px solid $border-color;
+
+    &__subtitle {
+        margin-bottom: $spacer-3;
+        font-size: $fs_medium;
+        opacity: .8;
+    }
+}

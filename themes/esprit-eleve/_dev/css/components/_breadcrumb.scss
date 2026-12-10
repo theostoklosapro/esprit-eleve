@@ -1,0 +1,30 @@
+.breadcrumb {
+    padding: 0;
+    margin-bottom: $spacer-2;
+    background-color: transparent;
+
+    a {
+        color: $c_txt;
+        text-decoration: underline;
+        opacity: .5;
+        transition: opacity .3s ease-out;
+
+        &:hover {
+            opacity: 1;
+        }
+    }
+
+    .breadcrumb-item {
+        + .breadcrumb-item {
+            margin-top: 0;
+
+            &::before {
+                content: '-';
+            }
+        }
+
+        &.active {
+            color: $c_txt;
+        }
+    }
+}

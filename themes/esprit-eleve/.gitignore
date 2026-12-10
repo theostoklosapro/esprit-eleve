@@ -1,0 +1,23 @@
+# --- Dépendances / build tooling ---
+_dev/node_modules/
+
+# --- Fichiers générés par SVGIconsFontGenerator ---
+# (source = _dev/icons/*.svg)
+_dev/webfonts/
+
+# --- Sorties webpack (générées par `npm run dev` / `npm run build`) ---
+# output.path = themes/esprit-eleve/assets/
+assets/css/
+assets/js/
+assets/webfonts/
+assets/backgrounds/
+assets/cache/
+
+# --- Caches / logs divers ---
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+.stylelintcache

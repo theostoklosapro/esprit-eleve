@@ -1,0 +1,80 @@
+// Fonts
+$font-text: 'Cormorant Garamond', serif;
+$font-title: 'Cormorant Garamond', serif;
+$font-family-sans-serif: $font-text;
+$headings-font-family: $font-title;
+
+$font-size-base: 1rem; // Assumes the browser default, typically `16px`;
+
+// Font size title
+$h1-font-size: 48px;
+$h2-font-size: 32px;
+$h3-font-size: 24px;
+$h4-font-size: 20px;
+$h5-font-size: 18px;
+$h6-font-size: 16px;
+$h1-big-font-size: 46px;
+$h1-biggest-font-size: 56px;
+
+// Line height title
+$h1-line-height: 1.2;
+$h2-line-height: 1.2;
+$h3-line-height: 1.2;
+$h4-line-height: 1.2;
+$h5-line-height: 1.2;
+$h6-line-height: 1.2;
+$h1-big-line-height: 63px;
+$h1-biggest-line-height: 56px;
+
+// Font size title mobile
+$h1-mobile-font-size: 26px;
+$h2-mobile-font-size: 24px;
+$h3-mobile-font-size: 20px;
+$h4-mobile-font-size: 16px;
+$h5-mobile-font-size: 16px;
+$h6-mobile-font-size: 14px;
+
+// Line height title mobile
+$h1-mobile-line-height: 36px;
+$h2-mobile-line-height: 32px;
+$h3-mobile-line-height: 28px;
+$h4-mobile-line-height: 22px;
+$h5-mobile-line-height: 22px;
+$h6-mobile-line-height: 18px;
+
+// Font size text
+$fs_large: 20px;
+$fs_medium: 18px;
+$fs_normal: 16px;
+$fs_small: 14px;
+$fs_xsmall: 12px;
+$fs_icon: 20px;
+
+// Line height text
+// $small-font-size: $fs_small;
+$large-line-height: 28px;
+$medium-line-height: 25px;
+$normal-line-height: 22px;
+$small-line-height: 17px;
+$xsmall-line-height: 17px;
+
+// Icons
+$fs-icon-regular: 20px;
+$lh-icon-regular: 20px;
+
+/*
+ *  Bootstrap override
+*/
+
+$display1-size: $h1-font-size;
+$display1-weight: 700;
+$display2-size: $h2-font-size;
+$display2-weight: 700;
+$display3-size: $h3-font-size;
+$display3-weight: 700;
+$display4-size: $h4-font-size;
+$display4-weight: 700;
+$display5-size: $h5-font-size;
+$display5-weight: 700;
+$display6-size: $h6-font-size;
+$display6-weight: 700;

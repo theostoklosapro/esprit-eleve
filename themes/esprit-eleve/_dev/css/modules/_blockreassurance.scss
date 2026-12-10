@@ -1,0 +1,110 @@
+// General
+div.blockreassurance {
+    padding: $spacer-3 0;
+    border-top: 1px solid $border-color;
+    text-align: left;
+
+    .row {
+        justify-content: center;
+
+        > div + div {
+            @include media-breakpoint-down(sm) {
+                margin-top: $spacer;
+            }
+        }
+    }
+
+    span,
+    p {
+        color: $reassurance-text-color !important;
+    }
+
+    .block-reassurance-item {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: $spacer;
+
+        @include media-breakpoint-down(md) {
+            gap: $spacer-0_5;
+        }
+    }
+
+    .block-icon {
+        height: 50px;
+
+        @include media-breakpoint-down(sm) {
+            display: block;
+            width: auto;
+            float: none;
+            margin: 0;
+        }
+
+        img,
+        svg {
+            display: block;
+            width: 40px;
+            height: 40px;
+        }
+    }
+
+    .block-title {
+        font-family: $font-title;
+
+        @include media-breakpoint-down(sm) {
+            height: max-content;
+            max-width: 100%;
+            padding-top: 0;
+            margin-top: 0;
+        }
+    }
+
+    p {
+        margin-bottom: 0;
+    }
+}
+
+// Product
+div.blockreassurance.blockreassurance_product {
+    background-color: $body-bg-color;
+
+    span,
+    p {
+        color: $c_txt !important;
+    }
+}
+
+// Footer
+#footer div.blockreassurance {
+    width: calc(100% - 100px);
+    padding: 40px;
+    margin: 0 50px 100px;
+    border-radius: $border-radius;
+    text-align: center;
+
+    @include media-breakpoint-down(md) {
+        width: calc(100% - 60px);
+        margin: 0 30px 80px;
+    }
+
+    @include media-breakpoint-down(sm) {
+        width: 100%;
+        padding: 40px 45px;
+        margin: 0 0 80px;
+        border-radius: 0;
+    }
+
+    // .row > div {
+    //     @include media-breakpoint-down(md) {
+    //         &:nth-child(1),
+    //         &:nth-child(2) {
+    //             margin-bottom: $spacer-2;
+    //         }
+    //     }
+
+    //     @include media-breakpoint-down(sm) {
+    //         margin-bottom: $spacer-2;
+    //     }
+    // }
+}

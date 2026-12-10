@@ -1,0 +1,92 @@
+@mixin ft(
+    $family,
+    $size,
+    $weight,
+    $lineheight,
+    $texttransform: none) {
+    font-family: $family;
+    font-size: $size;
+    font-weight: $weight;
+    line-height: $lineheight;
+    text-transform: $texttransform;
+}
+
+@mixin ft-resp(
+    $family,
+    $size,
+    $weight,
+    $lineheight,
+    $size_tablet,
+    $lineheight_tablet,
+    $size_mobile,
+    $lineheight_mobile,
+    $texttransform: none) {
+    font-family: $family;
+    font-size: $size;
+    font-weight: $weight;
+    line-height: $lineheight;
+    text-transform: $texttransform;
+
+    @include media-breakpoint-down(md) {
+        font-size: $size_tablet;
+        line-height: $lineheight_tablet;
+    }
+
+    @include media-breakpoint-down(sm) {
+        font-size: $size_mobile;
+        line-height: $lineheight_mobile;
+    }
+}
+
+@mixin ft-resp-mobile(
+    $family,
+    $size,
+    $weight,
+    $lineheight,
+    $size_mobile,
+    $lineheight_mobile,
+    $texttransform: none) {
+    font-family: $family;
+    font-size: $size;
+    font-weight: $weight;
+    line-height: $lineheight;
+    text-transform: $texttransform;
+
+    @include media-breakpoint-down(sm) {
+        font-size: $size_mobile;
+        line-height: $lineheight_mobile;
+    }
+}
+
+@mixin svg-color($color) {
+    .svg-fill {
+        fill: $color;
+    }
+
+    .svg-stroke {
+        stroke: $color;
+    }
+}
+
+@mixin btn ($bg-color, $color, $border, $border-radius, $padding, $bg-color-state, $color-state, $border-state) {
+    padding: $padding;
+    background-color: $bg-color;
+    border: $border;
+    border-radius: $border-radius;
+    font-family: $font-title;
+    color: $color;
+    transition: .3s ease-out;
+
+    &:focus,
+    &:active {
+        background-color: $bg-color;
+        border: $border;
+        color: $color;
+    }
+
+    &:hover {
+        background-color: $bg-color-state;
+        border: $border-state;
+        color: $color-state;
+    }
+}

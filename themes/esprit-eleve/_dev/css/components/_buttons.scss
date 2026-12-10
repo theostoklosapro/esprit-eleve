@@ -1,0 +1,93 @@
+button {
+    color: $c_txt;
+}
+
+.btn-unstyle {
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+    border: none;
+    text-align: left;
+    outline: none;
+
+    &:hover,
+    &:focus {
+        outline: none;
+    }
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    font-size: $fs_medium;
+    font-weight: 700;
+    line-height: $fs_normal + 2;
+    outline: none;
+    box-shadow: none;
+    gap: $spacer-0_5;
+
+    @include media-breakpoint-down(md) {
+        justify-content: center;
+        width: 100%;
+    }
+
+    &:focus,
+    &:hover,
+    &:active {
+        outline: none;
+        box-shadow: none !important;
+    }
+
+    &.btn-primary {
+        @include btn($primary, $black, 1px solid $primary, $border-radius, 20px 30px, $primary-dark, $secondary-light, 1px solid $primary-dark);
+    }
+
+    &.btn-secondary {
+        @include btn($secondary, $c_txt, 1px solid $secondary, $border-radius, 15px 20px, $secondary-dark, $c_txt, 1px solid $secondary-dark);
+    }
+
+    &.btn-secondary-dark {
+        @include btn($secondary-dark, $c_txt, 1px solid $secondary-dark, $border-radius, 15px 20px, $secondary-dark, $c_txt, 1px solid $secondary-dark);
+    }
+
+    &.btn-tertiary {
+        @include btn($tertiary, $c_txt, 1px solid $tertiary, $border-radius, 15px 20px, $primary, $white, 1px solid $primary);
+    }
+
+    &.btn-dotted {
+        @include btn(transparent, $c_txt, 1px dashed $primary-05, $border-radius, 15px 20px, $secondary, $c_txt, 1px solid $secondary);
+    }
+
+    &.btn-body-color {
+        @include btn($body-bg-color, $primary, 1px solid $primary, $border-radius, 15px 20px, $primary, $white, 1px solid $primary);
+    }
+
+    &.disabled,
+    &:disabled {
+        cursor: default;
+        opacity: .5;
+    }
+
+    &.btn-small {
+        padding: 10px $spacer-1_5;
+        font-size: $fs_normal;
+        line-height: $normal-line-height;
+    }
+
+    &.btn-icon-only {
+        i {
+            display: block;
+        }
+    }
+
+    &.btn-square {
+        padding: 12px 13px;
+    }
+}
+
+.btn-link {
+    padding: 0;
+    background-color: transparent;
+    border: none;
+}

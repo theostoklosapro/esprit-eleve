@@ -1,0 +1,14 @@
+# Tout ignorer par défaut
+/*
+/.*
+
+# Sauf la racine contrôlée ci-dessous
+!/.gitignore
+!/themes
+/themes/*
+!/themes/esprit-eleve
+
+# Inclure les modules personnalisés ee_
+!/modules
+/modules/*
+!/modules/ee_*/
